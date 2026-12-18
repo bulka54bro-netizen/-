@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6A11CB">
+<title>ЕГЭ-Навигатор — подготовка к ЕГЭ</title>
+<style>
+:root{--purple:#6A11CB;--pink:#FF6EC4;--ink:#242033;--muted:#6d687b;--line:#eee9f5;--soft:#faf7ff;--grad:linear-gradient(135deg,#6A11CB 0%,#FF6EC4 100%);--shadow:0 12px 35px rgba(67,35,111,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit}.hero{background:var(--grad);color:#fff;padding:68px 22px 76px;text-align:center}.hero-inner{max-width:950px;margin:auto}.brand{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:850;letter-spacing:-.04em;margin:0 0 15px}.hero p{font-size:clamp(1rem,2.2vw,1.2rem);max-width:790px;margin:0 auto;color:rgba(255,255,255,.94)}.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-inner{max-width:1160px;margin:auto;padding:12px 22px;display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap}.nav a{text-decoration:none;font-weight:650;font-size:.94rem;color:#514960}.nav a:hover{color:var(--purple)}main{max-width:1160px;margin:auto;padding:0 22px}.section{padding:66px 0}.section-title{font-size:clamp(1.8rem,4vw,2.45rem);line-height:1.2;margin:0 0 12px;font-weight:800;letter-spacing:-.025em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);margin:0 0 30px;font-size:1.05rem}.about-grid,.resource-grid,.calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.info-card,.resource-card,.calc-card,.plan-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:var(--shadow)}.info-card h3,.resource-card h3,.calc-card h3{margin:0 0 9px;font-size:1.1rem}.info-card p,.resource-card p{margin:0;color:var(--muted)}.resource-card{display:flex;flex-direction:column;align-items:flex-start;min-height:220px}.resource-card .tag{font-size:.76rem;font-weight:750;color:var(--purple);background:#f3eaff;padding:5px 10px;border-radius:30px;margin-bottom:12px}.resource-card p{flex:1}.link-btn,.primary-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:11px;background:var(--grad);color:#fff;font-weight:750;padding:11px 17px;margin-top:18px;cursor:pointer;transition:transform .15s,box-shadow .15s}.link-btn:hover,.primary-btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px #6a11cb35}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}table{width:100%;border-collapse:collapse;min-width:780px;background:#fff}th,td{text-align:left;padding:15px 16px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f7f1ff;color:#4f277e;font-size:.9rem}td{font-size:.92rem;color:#514b5d}tr:last-child td{border-bottom:0}.plan-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.week-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.day{padding:14px 16px;border:1px solid var(--line);border-radius:13px;background:#fff}.day strong{display:block;color:var(--purple);margin-bottom:3px}.formula{background:var(--soft);border:1px solid #eee3ff;border-radius:16px;padding:22px}.formula h3{margin:0 0 10px}.formula strong{color:var(--purple)}.calculator{background:linear-gradient(180deg,#fcf9ff 0%,#fff 100%);border:1px solid #eee5fa;border-radius:24px;padding:clamp(20px,4vw,34px);box-shadow:var(--shadow)}.calc-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.field label{display:block;font-weight:700;margin-bottom:7px}.field select{width:100%;padding:13px 14px;border:1px solid #ddd4e9;border-radius:11px;background:#fff;color:var(--ink);font:inherit;outline:none}.field select:focus{border-color:var(--purple);box-shadow:0 0 0 3px #6a11cb18}.primary-btn{font:inherit;font-weight:750;font-size:1rem;padding:13px 22px;margin-top:20px}.hint{color:#a33b55;font-weight:650;min-height:25px;margin:9px 0 0}.calc-note{color:var(--muted);font-size:.9rem;margin:16px 0 0}.results{display:none;margin-top:26px}.results.show{display:block}.results h3{margin:0 0 15px}.result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.result-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.result-item span{display:block;color:var(--muted);font-size:.87rem}.result-item strong{display:block;font-size:1.55rem;color:var(--purple);margin-top:3px}.weekly-result{margin-top:13px;padding:17px;border-radius:14px;background:#f5edff;border:1px solid #eadbff}.weekly-result strong{color:#57209a}.survey{text-align:center;background:var(--soft);border:1px solid #eee3ff;border-radius:22px;padding:36px 22px}.survey p{color:var(--muted);margin:0}.footer{margin-top:25px;background:#251b35;color:#eee7f5;text-align:center;padding:25px 20px;font-size:.92rem}.small{font-size:.82rem;color:var(--muted)}@media(max-width:800px){.about-grid,.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.calc-form{grid-template-columns:1fr 1fr}.plan-layout{grid-template-columns:1fr}}@media(max-width:560px){.hero{padding:52px 18px 58px}.nav-inner{gap:8px 16px}.nav a{font-size:.86rem}.section{padding:48px 0}.about-grid,.resource-grid,.calc-form,.result-grid,.week-list{grid-template-columns:1fr}.info-card,.resource-card{padding:19px}.calculator{padding:18px}.survey{padding:27px 18px}}
+
+/* Дополнительная защита сетки калькулятора от переполнения */
+.calculator{width:100%;min-width:0;overflow:hidden}
+#calcForm{width:100%;min-width:0}
+.calc-form{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));align-items:end}
+.field{min-width:0;width:100%}
+.field label{line-height:1.35;min-height:2.7em}
+.field select{display:block;width:100%;max-width:100%;min-width:0}
+#calcForm .primary-btn{max-width:100%;white-space:normal}
+.result-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.result-item{min-width:0;overflow-wrap:anywhere}
+.result-item strong{overflow-wrap:anywhere;line-height:1.25}
+.weekly-result{overflow-wrap:anywhere}
+@media(max-width:480px){
+  .calculator{padding:16px}
+  .calc-form{grid-template-columns:minmax(0,1fr);gap:13px}
+  .field label{min-height:0}
+  .result-grid{grid-template-columns:minmax(0,1fr)}
+  #calcForm .primary-btn{width:100%}
+}
+
+
+/* Живой градиент и фирменный знак */
+.hero{
+  background:linear-gradient(135deg,#6A11CB,#9B35D5,#FF6EC4,#8D42D8,#6A11CB);
+  background-size:300% 300%;
+  animation:gradientFlow 12s ease-in-out infinite;
+}
+@keyframes gradientFlow{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.brand-lockup{display:flex;align-items:center;justify-content:center;gap:13px;margin:0 auto 13px}
+.brand-mark{width:54px;height:54px;flex:0 0 54px;filter:drop-shadow(0 5px 12px rgba(40,0,70,.2))}
+.brand{margin:0}
+.section-title{background-size:200% auto;animation:titleGlow 7s ease-in-out infinite}
+@keyframes titleGlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+/* Появление карточек при прокрутке */
+.reveal-ready .reveal{
+  opacity:0;
+  transform:translateY(25px) scale(.965);
+  transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.25,1);
+  will-change:opacity,transform;
+}
+.reveal-ready .reveal.is-visible{opacity:1;transform:translateY(0) scale(1)}
+.reveal-ready .reveal:nth-child(3n+2){transition-delay:.07s}
+.reveal-ready .reveal:nth-child(3n){transition-delay:.13s}
+@media(prefers-reduced-motion:reduce){
+  .hero,.section-title{animation:none}
+  .reveal-ready .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+@media(max-width:560px){
+  .brand-lockup{gap:9px}
+  .brand-mark{width:43px;height:43px;flex-basis:43px}
+}
+
+
+/* Небольшая декоративная загрузка калькулятора */
+.primary-btn:disabled{opacity:.82;cursor:wait;transform:none;box-shadow:none}
+.calc-loading{display:none;align-items:center;gap:11px;margin-top:18px;padding:13px 15px;border:1px solid #eadbff;border-radius:13px;background:#fbf7ff;color:#59259a;font-weight:650}
+.calc-loading.show{display:flex}
+.calc-spinner{width:19px;height:19px;flex:0 0 19px;border:3px solid #e6d6fb;border-top-color:#9b35d5;border-right-color:#ff6ec4;border-radius:50%;animation:calcSpin .75s linear infinite}
+@keyframes calcSpin{to{transform:rotate(360deg)}}
+
+
+/* Отдельная типографика главного экрана */
+.hero{font-family:"Trebuchet MS","Segoe UI",sans-serif}
+.hero .brand{font-family:"Trebuchet MS","Segoe UI",sans-serif;font-weight:900;letter-spacing:-.055em}
+.hero p{font-family:"Segoe UI",Arial,sans-serif;font-weight:400;letter-spacing:.01em}
+
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="brand-lockup">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Логотип ЕГЭ-Навигатора">
+        <defs><linearGradient id="markGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#f8d9ff"/></linearGradient></defs>
+        <rect x="3" y="3" width="58" height="58" rx="18" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.72)" stroke-width="1.5"/>
+        <path d="M13 19.5c7-2.8 13.2-1.8 19 2.2v25c-5.8-4-12-5-19-2.2z" fill="url(#markGradient)" opacity=".98"/>
+        <path d="M51 19.5c-7-2.8-13.2-1.8-19 2.2v25c5.8-4 12-5 19-2.2z" fill="#fff" opacity=".82"/>
+        <path d="M32 22v25" stroke="#7d2abf" stroke-width="2" stroke-linecap="round"/>
+        <path d="m39 14 2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="#fff"/>
+      </svg>
+      <h1 class="brand">ЕГЭ-Навигатор</h1>
+    </div>
+    <p>Где и как готовиться к ЕГЭ эффективно: официальные ресурсы, сравнение платформ и готовый план — в одном месте.</p>
+  </div>
+</header>
+<nav class="nav" aria-label="Основная навигация"><div class="nav-inner">
+  <a href="#about">О проекте</a><a href="#resources">Ресурсы</a><a href="#compare">Сравнение</a><a href="#plan">План</a><a href="#calculator">Калькулятор</a><a href="#survey">Анкета</a>
+</div></nav>
+<main>
+<section class="section" id="about">
+  <h2 class="section-title">О проекте</h2>
+  <p class="lead">Подготовка к ЕГЭ не обязательно должна начинаться с покупки дорогого курса.</p>
+  <div class="about-grid">
+    <article class="info-card reveal"><h3>Проблема</h3><p>Многие выпускники тратят деньги на курсы, не зная о бесплатных официальных материалах ФИПИ и других доступных инструментах.</p></article>
+    <article class="info-card reveal"><h3>Гипотеза</h3><p>Сочетание ФИПИ, «Решу ЕГЭ» и одного подходящего платного курса может дать эффективную подготовку при меньших затратах.</p></article>
+    <article class="info-card reveal"><h3>Цель</h3><p>Помочь выпускникам выбрать подходящие ресурсы и выстроить понятный, реалистичный план подготовки.</p></article>
+  </div>
+</section>
+<section class="section" id="resources">
+  <h2 class="section-title">Полезные ресурсы</h2><p class="lead">Начни с официальных материалов, а затем выбери дополнительные инструменты под свои задачи.</p>
+  <div class="resource-grid">
+    <article class="resource-card reveal"><span class="tag">Официальный ресурс</span><h3>ФИПИ</h3><p>Демоверсии, спецификации, кодификаторы и открытый банк заданий ЕГЭ.</p><a class="link-btn" href="https://fipi.ru/" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></article>
+    <article class="resource-card reveal"><span class="tag">Практика</span><h3>Решу ЕГЭ</h3><p>Тренировочные задания по предметам, тематические подборки и варианты.</p><a class="link-btn" href="https://reshuege.ru/" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></article>
+    <article class="resource-card reveal"><span class="tag">Обучение</span><h3>ЯКласс</h3><p>Интерактивные задания, теория и тренировка по школьным предметам.</p><a class="link-btn" href="https://www.yaklass.ru/" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></article>
+    <article class="resource-card reveal"><span class="tag">Официальная информация</span><h3>Рособрнадзор</h3><p>Новости, правила проведения экзаменов и официальные разъяснения.</p><a class="link-btn" href="https://obrnadzor.gov.ru/" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></article>
+    <article class="resource-card reveal"><span class="tag">Платный и бесплатный контент</span><h3>Фоксфорд</h3><p>Онлайн-курсы, занятия с преподавателями и учебные материалы.</p><a class="link-btn" href="https://foxford.ru/" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></article>
+    <article class="resource-card reveal"><span class="tag">Официальный ресурс</span><h3>Портал ЕГЭ</h3><p>Информация об экзамене, расписании, участии и результатах.</p><a class="link-btn" href="https://obrnadzor.gov.ru/" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></article>
+  </div>
+</section>
+<section class="section" id="compare">
+  <h2 class="section-title">Сравнение платформ</h2><p class="lead">Общие ориентиры: условия и набор материалов могут меняться, поэтому проверяй актуальную информацию на сайтах платформ.</p>
+  <div class="table-wrap reveal"><table>
+    <thead><tr><th>Критерий</th><th>ФИПИ</th><th>Решу ЕГЭ</th><th>Умскул</th><th>Школково</th></tr></thead>
+    <tbody>
+      <tr><td><b>Цена</b></td><td>Бесплатно</td><td>Основные тренировки доступны бесплатно</td><td>Есть бесплатные материалы и платные курсы</td><td>Есть бесплатные материалы и платные курсы</td></tr>
+      <tr><td><b>Статус</b></td><td>Официальный институт</td><td>Образовательный тренировочный сайт</td><td>Онлайн-школа</td><td>Онлайн-школа</td></tr>
+      <tr><td><b>Что даёт</b></td><td>Демоверсии, кодификаторы, спецификации, открытый банк</td><td>Практика по темам и вариантам</td><td>Курсы, занятия и домашние задания</td><td>Курсы, разборы и тренировки</td></tr>
+      <tr><td><b>Объяснения</b></td><td>Методические материалы и критерии</td><td>Зависят от задания и решения</td><td>Объяснения преподавателей</td><td>Объяснения преподавателей</td></tr>
+      <tr><td><b>Минус</b></td><td>Не заменяет систематические занятия</td><td>Нужна самостоятельная проверка прогресса</td><td>Полный курс может быть платным</td><td>Полный курс может быть платным</td></tr>
+      <tr><td><b>Кому подойдёт</b></td><td>Всем для знакомства с форматом ЕГЭ</td><td>Тем, кому нужна регулярная практика</td><td>Тем, кому важны структура и поддержка</td><td>Тем, кому нужны подробные разборы</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="section" id="plan">
+  <h2 class="section-title">План подготовки</h2><p class="lead">Пример недельного ритма, который можно адаптировать под предмет и нагрузку.</p>
+  <div class="plan-layout">
+    <div class="week-list">
+      <div class="day reveal"><strong>Понедельник</strong>Теория новой темы</div><div class="day reveal"><strong>Вторник</strong>Практика по теме</div>
+      <div class="day reveal"><strong>Среда</strong>Разбор ошибок</div><div class="day reveal"><strong>Четверг</strong>Изучение новой темы</div>
+      <div class="day reveal"><strong>Пятница</strong>Практика и закрепление</div><div class="day reveal"><strong>Суббота</strong>Пробный вариант</div>
+      <div class="day reveal"><strong>Воскресенье</strong>Разбор пробника и отдых</div>
+    </div>
+    <aside class="formula reveal"><h3>Формула подготовки</h3><p><strong>60%</strong> — практика</p><p><strong>20%</strong> — теория</p><p><strong>20%</strong> — разбор ошибок</p><p><strong>Еженедельно</strong> — пробник с последующим анализом.</p></aside>
+  </div>
+</section>
+<section class="section" id="calculator">
+  <h2 class="section-title">Калькулятор подготовки</h2><p class="lead">Укажи предмет, срок и время в неделю — получи персональный план.</p>
+  <div class="calculator reveal">
+    <form id="calcForm" novalidate>
+      <div class="calc-form">
+        <div class="field"><label for="months">Сколько месяцев до экзамена</label><select id="months" required><option value="">Выбери срок</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>9</option><option>12</option></select></div>
+        <div class="field"><label for="hours">Сколько часов в неделю готов заниматься</label><select id="hours" required><option value="">Выбери время</option><option>2</option><option>3</option><option>5</option><option>7</option><option>10</option><option>14</option></select></div>
+        <div class="field"><label for="subject">Предмет</label><select id="subject" required><option value="">Выбери предмет</option><option>Русский язык</option><option>Математика (профиль)</option><option>Обществознание</option><option>Физика</option><option>Биология</option><option>Химия</option><option>История</option><option>Информатика</option><option>Английский</option></select></div>
+      </div>
+      <button class="primary-btn" id="calculateButton" type="button">Рассчитать план</button>
+      <div class="calc-loading" id="calcLoading" role="status" aria-live="polite">
+        <span class="calc-spinner" aria-hidden="true"></span>
+        <span>Составляем твой план подготовки...</span>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+    </form>
+    <p class="calc-note">Расчёт основан на методике: 60% практики + 20% теории + 20% разбора ошибок + еженедельный пробник. Это ориентир, а не гарантия балла.</p>
+    <div class="results" id="results" aria-live="polite">
+      <h3 id="resultTitle">Твой ориентир подготовки</h3>
+      <div class="result-grid">
+        <div class="result-item"><span>Всего часов до экзамена</span><strong id="total">—</strong></div>
+        <div class="result-item"><span>На теорию (20%)</span><strong id="theory">—</strong></div>
+        <div class="result-item"><span>На практику (60%)</span><strong id="practice">—</strong></div>
+        <div class="result-item"><span>На разбор ошибок (20%)</span><strong id="mistakes">—</strong></div>
+        <div class="result-item"><span>Пробников успеешь</span><strong id="exams">—</strong></div>
+        <div class="result-item"><span>Выбранный предмет</span><strong id="chosenSubject" style="font-size:1rem">—</strong></div>
+      </div>
+      <div class="weekly-result"><strong>План на неделю:</strong> <span id="weekly"></span></div>
+      <p class="small">Оценка рассчитана приблизительно: в месяце принято 4,3 недели, один пробник с разбором — около 6 часов.</p>
+    </div>
+  </div>
+</section>
+<section class="section" id="survey">
+  <div class="survey reveal"><h2 class="section-title">Анкета</h2><p>Помоги сделать проект полезнее — поделись своим опытом подготовки к ЕГЭ.</p>
+    <!-- Замени # на ссылку своей Google Forms -->
+    <a class="link-btn" href="https://forms.google.com/" target="_blank" rel="noopener noreferrer">Пройти анкету ↗</a>
+  </div>
+</section>
+</main>
+<footer class="footer">Индивидуальный проект · ЕГЭ-Навигатор · 2026</footer>
+<script>
+(function () {
+  function setupEgeCalculator() {
+    var button = document.getElementById('calculateButton');
+    if (!button || button.dataset.bound === 'yes') return;
+    button.dataset.bound = 'yes';
+
+    button.addEventListener('click', function () {
+      var months = Number(document.getElementById('months').value);
+      var hours = Number(document.getElementById('hours').value);
+      var subject = document.getElementById('subject').value;
+      var hint = document.getElementById('hint');
+      var loading = document.getElementById('calcLoading');
+      var results = document.getElementById('results');
+
+      if (!months || !hours || !subject) {
+        hint.textContent = 'Заполни все поля';
+        results.classList.remove('show');
+        return;
+      }
+
+      if (button.disabled) return;
+      hint.textContent = '';
+      button.disabled = true;
+      button.textContent = 'Рассчитываем...';
+      loading.classList.add('show');
+      results.classList.remove('show');
+
+      window.setTimeout(function () {
+        var total = Math.round(months * 4.3 * hours);
+        document.getElementById('total').textContent = total + ' ч';
+        document.getElementById('theory').textContent = Math.round(total * 0.2) + ' ч';
+        document.getElementById('practice').textContent = Math.round(total * 0.6) + ' ч';
+        document.getElementById('mistakes').textContent = Math.round(total * 0.2) + ' ч';
+        document.getElementById('exams').textContent = Math.floor(total / 6);
+        document.getElementById('chosenSubject').textContent = subject;
+        document.getElementById('resultTitle').textContent = 'Твой ориентир подготовки: ' + subject;
+
+        var weekly;
+        if (hours <= 3) weekly = '1 теория + 1 практика';
+        else if (hours <= 7) weekly = '1 теория + 2 практики + 1 разбор';
+        else if (hours <= 10) weekly = '2 теории + 3 практики + 1 разбор + 1 пробник';
+        else weekly = '2 теории + 4 практики + 1 разбор + 1 пробник + 1 повтор';
+        document.getElementById('weekly').textContent = weekly;
+
+        loading.classList.remove('show');
+        results.classList.add('show');
+        button.disabled = false;
+        button.textContent = 'Рассчитать план';
+        results.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 1100);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupEgeCalculator);
+  } else {
+    setupEgeCalculator();
+  }
+})();
+</script>
+
+<script>
+(function(){
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('reveal-ready');
+  const items = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.12, rootMargin: '0px 0px -35px 0px'});
+  items.forEach(item => observer.observe(item));
+})();
+</script>
+
+</body>
+</html>
